@@ -1,6 +1,0 @@
-{
-  "pilot": "window.__pilot=setInterval(()=>{const i=window.__game.info;if(i&&i.grounded&&i.gap!==null&&i.gap<i.speed*0.42){window.dispatchEvent(new KeyboardEvent('keydown',{code:'Space'}));setTimeout(()=>window.dispatchEvent(new KeyboardEvent('keyup',{code:'Space'})),130)}},30)",
-  "wait": 6000,
-  "check": "window.__game.score > 0",
-  "finish": "clearInterval(window.__pilot)"
-}
